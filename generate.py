@@ -139,6 +139,9 @@ def info_lines(s):
                        (" " + "." * max(1, INFO_W - split - right_used - 1) + " ", "dim"),
                        (v2, "val")]
 
+    def cont(value):
+        return [(". ", "dim"), (" " + "." * max(1, INFO_W - 2 - len(value) - 2) + " ", "dim"), (value, "val")]
+
     blank = [(".", "dim")]
     return [
         [("steven", "key-h"), ("@", "dim"), ("ortega ", "key-h"), ("—" * (INFO_W - 14), "dim")],
@@ -153,7 +156,9 @@ def info_lines(s):
         kv("Languages.ML", "PyTorch, scikit-learn +"),
         blank,
         kv("Shipped.Founder", "Krowe (100+ users)"),
-        kv("Shipped.Awards", "1st @ CQ Hacks 2026"),
+        kv("Shipped.Awards", "1st @ Agentic AI Hackathon 2.0"),
+        cont("1st @ Ship an Agent"),
+        cont("1st @ CQ Hacks 2026"),
         blank,
         header("- Contact"),
         kv("Email", "steven.ortega426@gmail.com"),

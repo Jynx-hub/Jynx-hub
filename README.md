@@ -40,8 +40,12 @@
 ![React](badges/react.svg)&nbsp;
 ![Three.js](badges/threedotjs.svg)&nbsp;
 ![Tailwind](badges/tailwind.svg)&nbsp;
+![shadcn/ui](badges/shadcnui.svg)&nbsp;
 ![Vite](badges/vite.svg)&nbsp;
 ![Vercel](badges/vercel.svg)&nbsp;
 ![Vitest](badges/vitest.svg)&nbsp;
 ![Playwright](badges/playwright.svg)&nbsp;
-![pytest](badges/pytest.svg)
+![pytest](badges/pytest.svg)&nbsp;
+![React Native](badges/reactnative.svg)&nbsp;
+![Swift](badges/swift.svg)&nbsp;
+![Rust](badges/rust.svg)

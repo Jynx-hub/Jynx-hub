@@ -102,7 +102,7 @@ def fetch_stats():
 
 # ---- info panel -------------------------------------------------------------
 
-INFO_W = 58  # characters per info line
+INFO_W = 59  # characters per info line (room for "Hackathon Wins" + value)
 
 
 def fmt(n):
@@ -125,7 +125,9 @@ def info_lines(s):
             segs.append((p, "key"))
         segs.append((":", "dim"))
         used = 2 + len(key) + 1 + 1 + len(value)
-        segs.append((" " + "." * max(1, INFO_W - used - 1) + " ", "dim"))
+        # Allow 0 leader dots when key+value already fill INFO_W (still keeps
+        # the surrounding spaces so the value stays right-aligned).
+        segs.append((" " + "." * max(0, INFO_W - used - 1) + " ", "dim"))
         segs.append((value, "val"))
         return segs
 
@@ -156,7 +158,7 @@ def info_lines(s):
         kv("Languages.ML", "PyTorch, scikit-learn +"),
         blank,
         kv("Shipped.Founder", "Krowe (100+ users)"),
-        kv("Shipped.1st", "Agentic AI 2.0, Ship an Agent, CQ Hacks"),
+        kv("Hackathon Wins", "Agentic AI 2.0, Ship an Agent, CQ Hacks"),
         blank,
         header("- Contact"),
         kv("Email", "steven.ortega426@gmail.com"),

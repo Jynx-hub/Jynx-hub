@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="1003px" height="530px" font-size="16px">
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ConsolasFallback,Consolas,monospace" width="1012px" height="530px" font-size="16px">
 <style>@font-face{src:local('Consolas'),local('Consolas Bold');font-family:'ConsolasFallback';font-display:swap;-webkit-size-adjust:109%;size-adjust:109%;}.dim{fill:#c2cfde}.key{fill:#953800}.key-h{fill:#24292f}.val{fill:#0a3069}.g0{fill:#bf8700}.g1{fill:#bf3989}.g2{fill:#8250df}.g3{fill:#0550ae}.g4{fill:#8c959f}text,tspan{white-space:pre;}</style>
-<rect width="1003px" height="530px" fill="#f6f8fa" rx="15"/>
+<rect width="1012px" height="530px" fill="#f6f8fa" rx="15"/>
 <text x="15" y="30">
 <tspan x="15"><tspan class="g4">                              *         </tspan></tspan>
 <tspan x="15" dy="20"><tspan class="g4">       .                    .           </tspan></tspan>
@@ -29,27 +29,27 @@
 <tspan x="15" dy="20"><tspan class="g4">                                        </tspan></tspan>
 </text>
 <text x="429.1" y="30">
-<tspan x="429.1"><tspan class="key-h">steven</tspan><tspan class="dim">@</tspan><tspan class="key-h">ortega </tspan><tspan class="dim">————————————————————————————————————————————</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Cloud</tspan><tspan class="dim">:</tspan><tspan class="dim"> .................... </tspan><tspan class="val">AWS, Azure, Vercel, Supabase</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">School</tspan><tspan class="dim">:</tspan><tspan class="dim"> ................... </tspan><tspan class="val">Data Science @ UT Austin &#x27;29</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Employer</tspan><tspan class="dim">:</tspan><tspan class="dim"> ................................. </tspan><tspan class="val">Patel Gaines</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Current Role</tspan><tspan class="dim">:</tspan><tspan class="dim"> ..................... </tspan><tspan class="val">Full-Stack Developer</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Tools</tspan><tspan class="dim">:</tspan><tspan class="dim"> ....... </tspan><tspan class="val">Claude Code, Codex, Cursor, Docker, Git +</tspan></tspan>
+<tspan x="429.1"><tspan class="key-h">steven</tspan><tspan class="dim">@</tspan><tspan class="key-h">ortega </tspan><tspan class="dim">—————————————————————————————————————————————</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Cloud</tspan><tspan class="dim">:</tspan><tspan class="dim"> ..................... </tspan><tspan class="val">AWS, Azure, Vercel, Supabase</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">School</tspan><tspan class="dim">:</tspan><tspan class="dim"> .................... </tspan><tspan class="val">Data Science @ UT Austin &#x27;29</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Employer</tspan><tspan class="dim">:</tspan><tspan class="dim"> .................................. </tspan><tspan class="val">Patel Gaines</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Current Role</tspan><tspan class="dim">:</tspan><tspan class="dim"> ...................... </tspan><tspan class="val">Full-Stack Developer</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Tools</tspan><tspan class="dim">:</tspan><tspan class="dim"> ........ </tspan><tspan class="val">Claude Code, Codex, Cursor, Docker, Git +</tspan></tspan>
 <tspan x="429.1" dy="20"><tspan class="dim">.</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Languages</tspan><tspan class="dim">.</tspan><tspan class="key">Programming</tspan><tspan class="dim">:</tspan><tspan class="dim"> . </tspan><tspan class="val">TypeScript, Python, SQL, Java +</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Languages</tspan><tspan class="dim">.</tspan><tspan class="key">Stack</tspan><tspan class="dim">:</tspan><tspan class="dim"> ...... </tspan><tspan class="val">Next.js, React, Node, Supabase +</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Languages</tspan><tspan class="dim">.</tspan><tspan class="key">ML</tspan><tspan class="dim">:</tspan><tspan class="dim"> .................. </tspan><tspan class="val">PyTorch, scikit-learn +</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Languages</tspan><tspan class="dim">.</tspan><tspan class="key">Programming</tspan><tspan class="dim">:</tspan><tspan class="dim"> .. </tspan><tspan class="val">TypeScript, Python, SQL, Java +</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Languages</tspan><tspan class="dim">.</tspan><tspan class="key">Stack</tspan><tspan class="dim">:</tspan><tspan class="dim"> ....... </tspan><tspan class="val">Next.js, React, Node, Supabase +</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Languages</tspan><tspan class="dim">.</tspan><tspan class="key">ML</tspan><tspan class="dim">:</tspan><tspan class="dim"> ................... </tspan><tspan class="val">PyTorch, scikit-learn +</tspan></tspan>
 <tspan x="429.1" dy="20"><tspan class="dim">.</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Shipped</tspan><tspan class="dim">.</tspan><tspan class="key">Founder</tspan><tspan class="dim">:</tspan><tspan class="dim"> .................... </tspan><tspan class="val">Krowe (100+ users)</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Shipped</tspan><tspan class="dim">.</tspan><tspan class="key">1st</tspan><tspan class="dim">:</tspan><tspan class="dim"> ... </tspan><tspan class="val">Agentic AI 2.0, Ship an Agent, CQ Hacks</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Shipped</tspan><tspan class="dim">.</tspan><tspan class="key">Founder</tspan><tspan class="dim">:</tspan><tspan class="dim"> ..................... </tspan><tspan class="val">Krowe (100+ users)</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Hackathon Wins</tspan><tspan class="dim">:</tspan><tspan class="dim"> . </tspan><tspan class="val">Agentic AI 2.0, Ship an Agent, CQ Hacks</tspan></tspan>
 <tspan x="429.1" dy="20"><tspan class="dim">.</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="key-h">- Contact </tspan><tspan class="dim">————————————————————————————————————————————————</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Email</tspan><tspan class="dim">:</tspan><tspan class="dim"> ...................... </tspan><tspan class="val">steven.ortega426@gmail.com</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="dim">:</tspan><tspan class="dim"> ................................ </tspan><tspan class="val">stevenortega3</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Portfolio</tspan><tspan class="dim">:</tspan><tspan class="dim"> ............................ </tspan><tspan class="val">stevenortega.dev</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="key-h">- Contact </tspan><tspan class="dim">—————————————————————————————————————————————————</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Email</tspan><tspan class="dim">:</tspan><tspan class="dim"> ....................... </tspan><tspan class="val">steven.ortega426@gmail.com</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">LinkedIn</tspan><tspan class="dim">:</tspan><tspan class="dim"> ................................. </tspan><tspan class="val">stevenortega3</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Portfolio</tspan><tspan class="dim">:</tspan><tspan class="dim"> ............................. </tspan><tspan class="val">stevenortega.dev</tspan></tspan>
 <tspan x="429.1" dy="20"><tspan class="dim">.</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="key-h">- GitHub Stats </tspan><tspan class="dim">———————————————————————————————————————————</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Repos</tspan><tspan class="dim">:</tspan><tspan class="dim"> .................. </tspan><tspan class="val">19</tspan><tspan class="dim"> | </tspan><tspan class="key">Stars</tspan><tspan class="dim">:</tspan><tspan class="dim"> ................ </tspan><tspan class="val">0</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Commits</tspan><tspan class="dim">:</tspan><tspan class="dim"> ............. </tspan><tspan class="val">2,528</tspan><tspan class="dim"> | </tspan><tspan class="key">Followers</tspan><tspan class="dim">:</tspan><tspan class="dim"> ............ </tspan><tspan class="val">4</tspan></tspan>
-<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Contributed</tspan><tspan class="dim">:</tspan><tspan class="dim"> ............. </tspan><tspan class="val">4</tspan><tspan class="dim"> | </tspan><tspan class="key">Joined</tspan><tspan class="dim">:</tspan><tspan class="dim"> ............ </tspan><tspan class="val">2021</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="key-h">- GitHub Stats </tspan><tspan class="dim">————————————————————————————————————————————</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Repos</tspan><tspan class="dim">:</tspan><tspan class="dim"> .................. </tspan><tspan class="val">19</tspan><tspan class="dim"> | </tspan><tspan class="key">Stars</tspan><tspan class="dim">:</tspan><tspan class="dim"> ................. </tspan><tspan class="val">0</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Commits</tspan><tspan class="dim">:</tspan><tspan class="dim"> ............. </tspan><tspan class="val">2,528</tspan><tspan class="dim"> | </tspan><tspan class="key">Followers</tspan><tspan class="dim">:</tspan><tspan class="dim"> ............. </tspan><tspan class="val">4</tspan></tspan>
+<tspan x="429.1" dy="20"><tspan class="dim">. </tspan><tspan class="key">Contributed</tspan><tspan class="dim">:</tspan><tspan class="dim"> ............. </tspan><tspan class="val">4</tspan><tspan class="dim"> | </tspan><tspan class="key">Joined</tspan><tspan class="dim">:</tspan><tspan class="dim"> ............. </tspan><tspan class="val">2021</tspan></tspan>
 </text></svg>
